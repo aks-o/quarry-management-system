@@ -22,18 +22,3 @@ class User(Base):
 
     def __repr__(self):
         return f"<User {self.email}>"
-
-class UserCreate(Base):
-    email: str
-    password: str
-    full_name: str
-    is_superuser: bool = False
-
-class UserUpdate(Base):
-    email: str = None
-    password: str = None
-    full_name: str = None
-    is_active: bool = None
-
-class UserInDB(User):
-    hashed_password: str

@@ -1,5 +1,5 @@
-﻿from pydantic import AnyHttpUrl, BaseSettings, EmailStr, validator
-from typing import List, Optional, Union
+﻿from pydantic_settings import BaseSettings
+from typing import List
 import os
 from dotenv import load_dotenv
 
@@ -25,7 +25,8 @@ class Settings(BaseSettings):
     FIRST_SUPERUSER_EMAIL: str = os.getenv("FIRST_SUPERUSER_EMAIL", "admin@example.com")
     FIRST_SUPERUSER_PASSWORD: str = os.getenv("FIRST_SUPERUSER_PASSWORD", "changethis")
     
-    class Config:
-        case_sensitive = True
+    model_config = {
+        "case_sensitive": True
+    }
 
 settings = Settings()

@@ -1,7 +1,8 @@
-﻿from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, Enum
+﻿from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, Enum, Float
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
 from app.db.base_class import Base
+import enum
 
 class MaintenanceType(str, enum.Enum):
     PREVENTIVE = "preventive"
