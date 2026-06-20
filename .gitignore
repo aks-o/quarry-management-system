@@ -1,32 +1,53 @@
-﻿__pycache__/
-*.py[cod]
-*.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+```
+# Compressed files
+*.zip
+
+# Environment
 .env
-.venv
-env/
+.env.local
+*.env.*
+
+# Dependencies
+.venv/
 venv/
-ENV/
-.idea/
-.vscode/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.so
+*.dylib
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
+
+# OS generated files
 .DS_Store
-*.db
-*.sqlite3
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.egg-info/
+.Python
+*.pot
+*.po
+*~
+.pytest_cache/
+.mypy_cache/
+```
